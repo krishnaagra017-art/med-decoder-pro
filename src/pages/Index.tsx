@@ -1,6 +1,7 @@
 import HeroSection from "@/components/HeroSection";
 import FileUpload from "@/components/FileUpload";
 import AnalysisResults from "@/components/AnalysisResults";
+import ChatBot from "@/components/ChatBot";
 
 const Index = () => {
   return (
@@ -8,6 +9,7 @@ const Index = () => {
       <HeroSection />
       <FileUpload />
       <AnalysisResults />
+      <ChatBot />
     </main>
   );
 };
